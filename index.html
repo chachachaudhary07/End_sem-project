@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app-root">
+
+  <!-- NAVBAR -->
+  <nav class="navbar glass-card">
+    <a href="index.html">Dashboard</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <h2>Dashboard</h2>
+
+  <!-- SEARCH CITY -->
+  <form id="addForm" class="search">
+    <input id="cityInput" placeholder="Add city..." />
+    <button type="submit">Add</button>
+  </form>
+
+  <!-- CITY CARDS GRID -->
+  <div id="cityGrid" class="city-grid"></div>
+
+</div>
+
+<script src="app.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

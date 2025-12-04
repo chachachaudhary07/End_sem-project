@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>City Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-root">
+
+  <!-- NAVBAR -->
+  <nav class="navbar glass-card">
+    <a href="index.html">Dashboard</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <button onclick="history.back()" class="glass-card" style="margin-bottom:18px;">← Back</button>
+
+  <!-- HERO -->
+  <div id="hero" class="hero glass-card"></div>
+
+  <!-- HOURLY -->
+  <div class="glass-card">
+    <h3>Hourly</h3>
+    <div id="hourlyList" class="hourly-list"></div>
+  </div>
+
+  <!-- WEEKLY -->
+  <div class="glass-card" style="margin-top:20px;">
+    <h3>5-Day Forecast</h3>
+    <div id="weeklyList" class="weekly-list"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script src="city.js"></script>
+</body>
+</html>
